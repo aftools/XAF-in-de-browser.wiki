@@ -1,4 +1,4 @@
-Dit is een aanvulling op de analyses in [Analyticslibrary.nl](http://analyticslibrary.nl* ).
+Dit is een aanvulling op de analyses in [Analyticslibrary.nl](http://analyticslibrary.nl).
 Zie de [functionele beschrijvingen](https://github.com/AnalyticsLibrary/Analytics/wiki/Analyses) van analyticslibrary.nl.
 
 sectie | toelichting
