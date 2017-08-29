@@ -1,4 +1,4 @@
-# Welkom bij project 'XAF in de Browser'.
+# Welkom bij project 'XAF in de browser'.
 
 Dit project bestaat uit twee delen:
 * De 'Xml Auditfile Financieel' (XAF) zichtbaar maken in de browser.
