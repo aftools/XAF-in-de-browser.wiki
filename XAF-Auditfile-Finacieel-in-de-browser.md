@@ -13,7 +13,7 @@ Nu kunt u zelf eenvoudig zien welke gegevens aanwezig zijn in het XAF bestand.
 Dit is een intensief proces dat enige tijd kan duren. Het project is daarom vooral geschikt voor relatief kleine auditfiles.
 
 ***
-## analyses van '[AnalyticsLibrary.nl](http://analyticslibrary.nl/)' in de browser.
+## Analyses van '[AnalyticsLibrary.nl](http://analyticslibrary.nl/)' in de browser.
 Het project 'AnalyticsLibrary' beschrijft een aantal analyses die uitgevoerd kunnen worden op de gegevens in auditfiles.   
 Voor een aantal softwarepakketten 'Audit Tools' zijn analyses uitgewerkt.  
 Dit project vult dat aan met uitwerkingen waarvoor géén speciale 'Audit Tools' nodig zijn, maar gebruikt software die op elke computer aanwezig is: de browser.   
