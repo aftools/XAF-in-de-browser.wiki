@@ -1,6 +1,6 @@
 # Welkom bij project 'XAF in de browser'.
 
-Dit project bestaat uit twee delen:
+Dit project verenigt twee doelen:
 * De 'Xml Auditfile Financieel' (XAF) zichtbaar maken in de browser.
 * De analyses van '[AnalyticsLibrary.nl](http://analyticslibrary.nl/)' uitvoeren in de browser.
 
